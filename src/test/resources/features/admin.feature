@@ -19,8 +19,8 @@ Feature: Admin Panel Authentication and Room Management
     Examples:
 
       | roomNumber | type   | accessible | price |
-      | 105        | Twin   | true       | 100   |
-      | 208        | Single | false      | 150   |
+      | 106        | Single | true       | 100   |
+      | 208        | Double | false      | 150   |
 
   Scenario: 03 Successful logout from the admin panel
     Given the user is logged into the admin panel as "admin"
